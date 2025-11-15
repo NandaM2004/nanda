@@ -1,0 +1,65 @@
+{
+  "claims_insights": {
+    "total_claims": 1100,
+    "unique_customers": 1,
+    "incident_causes": {
+      "Unknown": 1100
+    },
+    "claim_areas": {
+      "Unknown": 1100
+    },
+    "claim_types": {
+      "Unknown": 1100
+    },
+    "police_reports": {
+      "Unknown": 1100
+    },
+    "fraudulent_distribution": {
+      "Unknown": 1100
+    },
+    "total_policy_claims_stats": {
+      "mean": 0,
+      "median": 0,
+      "max": 0,
+      "min": 0,
+      "sum": 0
+    }
+  },
+  "demographics_insights": {
+    "total_customers": 1085,
+    "gender_distribution": {
+      "Unknown": 1085
+    },
+    "state_distribution": {
+      "Unknown": 1085
+    },
+    "segment_distribution": {
+      "Unknown": 1085
+    }
+  },
+  "merged_analysis": {
+    "fraud_by_gender": {
+      "Unknown": {
+        "Unknown": 1100
+      }
+    },
+    "claims_by_segment": {
+      "Unknown": 1100
+    },
+    "claims_by_state": {
+      "Unknown": 1100
+    },
+    "incident_by_gender": {
+      "Unknown": {
+        "Unknown": 1100
+      }
+    },
+    "correlation_fraud_claims": {
+      "Unknown": 0
+    }
+  },
+  "data_quality": {
+    "claims_completeness": 99.31818181818181,
+    "demographics_completeness": 100
+  }
+}
